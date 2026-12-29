@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Cotton Eye Joe - Gegagedigedagedago</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    button {
+      background-color: #ff9800;
+      color: #121212;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background-color: #e68900;
+    }
+    a {
+      color: #ff9800;
+      margin-top: 20px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🤠 Cotton Eye Joe (Gegagedigedagedago)</h1>
+  <p>Clica no botão para tocar o som (certifica-te que tens o ficheiro <b>cottoneyejoe.mp3</b> na mesma pasta).</p>
+
+  <button id="playBtn" onclick="toggleAudio()">▶️ Tocar Música</button>
+
+  <audio id="joeAudio" src="cottoneyejoe.mp3" loop></audio>
+
+  <a href="thenugget.html">Ir para o Nugget 🍗 ➡️</a>
+
+  <script>
+    function toggleAudio() {
+      const audio = document.getElementById('joeAudio');
+      const btn = document.getElementById('playBtn');
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Pausar Música';
+      } else {
+        audio.pause();
+        btn.textContent = '▶️ Tocar Música';
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>The Nugget - Roblox Man Face</title>
+  <style>
+    body {
+      background-color: #1a1a1a;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    .nugget-box {
+      width: 220px;
+      height: 220px;
+      background-color: #d9822b;
+      border-radius: 45% 55% 50% 50% / 55% 45% 55% 45%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      user-select: none;
+    }
+    .nugget-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: inherit;
+    }
+    .dancing {
+      animation: bounce 0.4s infinite alternate;
+    }
+    @keyframes bounce {
+      0% { transform: translateY(0) rotate(-8deg) scale(1.05); }
+      100% { transform: translateY(-25px) rotate(8deg) scale(0.95); }
+    }
+    a {
+      color: #ff9800;
+      margin-top: 25px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍗 The Roblox Nugget</h1>
+  <p>Clica no nugget para ele dançar!</p>
+
+  <div id="nugget" class="nugget-box" onclick="toggleDance()">
+    <img src="nugget.png" alt="Roblox Chicken Nugget" onerror="this.style.display='none'; this.parentElement.innerHTML='😏<br><small>(Coloca nugget.png na pasta)</small>';">
+  </div>
+
+  <a href="joe.html">⬅️ Voltar para o Cotton Eye Joe</a>
+
+  <script>
+    function toggleDance() {
+      const nugget = document.getElementById('nugget');
+      nugget.classList.toggle('dancing');
+    }
+  </script>
+
+</body>
+</html>
